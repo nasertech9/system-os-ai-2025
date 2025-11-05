@@ -1,0 +1,7 @@
+{
+  "name": "Aura OS - AI System",
+  "description": "A futuristic, browser-based operating system simulation with a desktop interface, AI-powered system assistant, and interactive applications. Experience a virtual computer system with a neon-glass aesthetic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
